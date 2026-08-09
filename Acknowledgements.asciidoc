@@ -1,0 +1,50 @@
+Credits
+
+A big thanks goes to the following for their invaluable contributions in no particular order (MORE INFO AND PEOPLE: TO BE WRITTEN)
+
+salvogiangri for the UN1CA build system, OneUI patches, and general help and support while developing
+Ocin4Ever for a lot of help especially on smali, advice and emotional support :D
+Igor for getting me into porting, teaching me the basics, and emotional support down the road
+Halal Beef for lk3rd, testing and misc help
+Emad for help with S10-specific fixes
+Duhan for help with vendor backports, a lot of fixes and advice
+Anan for all of his contributions to OneUI porting
+CiprianDinca for custom ExtremeROM ringtones
+PeterKnecht93 for help with smali and a lot of misc fixes
+tsn for some smali fixes and advice
+Nguyen Long for misc fixes and support
+AlexFurina for S10 specific fixes
+Luphaestus for Note 20 specific fixes
+Yagzie for engmode and misc fixes
+Fred for WFD, HDR10+, audiopolicy and more fixes
+Saad for help with build system
+Vince for help with kernel upstream
+Nhat Vo for Google Telemetry app removal
+Code Malaya for SPen Air Actions
+Renox for overlay patches and testing
+Ksawlii for FOD animation patch
+nalz0 for Multi-User support
+EndaDwagon for the big majority of the ExtremeROM Wiki
+Oskar N20/S22 Odinpacks, Building alot before we started using actions, some parts of the Wiki
+Mesazane for Building alot before we started using actions
+Dupa for Maintaining S22 Series (ROM + Kernel)
+RayShocker for HRM fix
+@april865 (TG) for ExtremeROM Nexus banner
+And everyone else who aided in testing, wiki, translations etc!
+Testers
+osrott61-gh
+Vlad
+EndaDwagon
+Dupa
+Im Mohammeeed
+habibi
+Original UN1CA credits:
+
+ShaDisNX255 for his help, time and for his NcX ROM which inspired this project
+DavidArsene for his help and time
+paulowesll for his help and support
+Simon1511 for his support and some of the device-specific patches
+ananjaser1211 for troubleshooting and his time
+iDrinkCoffee and RisenID for documentation revisioning
+LineageOS Team for their original OTA updater implementation
+All the UN1CA project contributors and testers ❤️
