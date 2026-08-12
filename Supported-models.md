@@ -1,4 +1,16 @@
-### Note20 Series
+### SUPPORTED MODELS
+
+## S20 Series
+S20 FE (SM-G780F) r8s
+
+S20 (SM-G980F/SM-G981B) x1s
+
+S20+ (SM-G985F/SM-G986B) y2s
+
+S20 Ultra (SM-G988B) z3s
+
+## Note20 Series
+Note 20 (SM-N980F/SM-N981B) c1s
 
 Note 20 Ultra (SM-N985F/SM-N986B) c2s
 
