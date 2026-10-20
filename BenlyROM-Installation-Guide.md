@@ -11,26 +11,26 @@ The phone itself (duh)
 **Quick Installation Instructions​**
 
 1️⃣ Unlock your boot loader​
-➖ Go to 'Settings' -> 'About phone' and find your build number.
-➖ Tap build number 6 times until you see “You’re now a developer”.
-➖ Go in Developer options > enable OEM unlocking.
-➖ Shut Down your Phone
-➖ Hold Vol + & Vol - and Connect the USB-C Cable
-➖ Device will boot in DOWNLOAD MODE.
-➖ Long press volume UP to unlock the bootloader
-(this will wipe your data and automatically reboot your device!).
-➖ After Reboot the Bootloader is unlocked.
+* ➖ Go to 'Settings' -> 'About phone' and find your build number.
+* ➖ Tap build number 6 times until you see “You’re now a developer”.
+* ➖ Go in Developer options > enable OEM unlocking.
+* ➖ Shut Down your Phone
+* ➖ Hold Vol + & Vol - and Connect the USB-C Cable
+* ➖ Device will boot in DOWNLOAD MODE.
+* ➖ Long press volume UP to unlock the bootloader
+* (this will wipe your data and automatically reboot your device!).
+* ➖ After Reboot the Bootloader is unlocked.
 
 2️⃣ Install BenlyROM
-➖ Boot Into Download mode.
-➖ Power off your device.
-➖ Boot into the custom TWRP recovery
-➖ Press volume key up.
-➖ Copy BenlyROM zip file to your microSD card or your phone 
-➖ In TWRP, tap Install, select the BenlyROM zip, and swipe to flash.
-➖ Once flashing completes, go back and tap Wipe > Format Data, then type "yes" to confirm. a Format Data wipe is needed. (when coming from older one ui versions)
-➖ Reboot System.
-➖ Thats it! Welcome to BenlyROM!
+* ➖ Boot Into Download mode.
+* ➖ Power off your device.
+* ➖ Boot into the custom TWRP recovery
+* ➖ Press volume key up.
+* ➖ Copy BenlyROM zip file to your microSD card or your phone 
+* ➖ In TWRP, tap Install, select the BenlyROM zip, and swipe to flash.
+* ➖ Once flashing completes, go back and tap Wipe > Format Data, then type "yes" to confirm. a Format Data wipe is needed. (when coming from older one ui versions)
+* ➖ Reboot System.
+* ➖ Thats it! Welcome to BenlyROM!
 
 First boot after a Format Data wipe can take a few minutes longer patiently wait. — this is normal.
 
