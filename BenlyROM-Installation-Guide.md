@@ -3,7 +3,7 @@ Welcome to the BenlyROM wiki!
 * A Computer with the required [Samsung USB Drivers](https://developer.samsung.com/android-usb-driver)
 * [Odin3](https://dl.extremerom.org/Odin3%20v3.14.1_3B_PatcheD.zip)
 * [ADB Platform Tools](https://dl.google.com/android/repository/platform-tools-latest-windows.zip)
-* A copy of ExtremeROM Nexus for your device [Releases](https://github.com/ExtremeXT/ExtremeROM/releases)
+* A copy of BenlyROM  for your device [Releases](https://github.com/benly-binh24/BenlyROM/releases)
 The phone itself (duh)
 * A USB C cable with data support
 * A functional brain
@@ -23,9 +23,8 @@ The phone itself (duh)
 
 2️⃣ Install BenlyROM
 * ➖ Boot Into Download mode.
-* ➖ Power off your device.
-* ➖ Boot into the custom TWRP recovery
-* ➖ Press volume key up.
+* ➖ Odin OdinPack.tar to install TWRP recovery
+* ➖ Hold Vol -  & power button to restart (Still Connect the USB-C Cable.) After reset hold Hold Vol +  & power button Boot into TWRP recovery
 * ➖ Copy BenlyROM zip file to your microSD card or your phone 
 * ➖ In TWRP, tap Install, select the BenlyROM zip, and swipe to flash.
 * ➖ Once flashing completes, go back and tap Wipe > Format Data, then type "yes" to confirm. a Format Data wipe is needed. (when coming from older one ui versions)
